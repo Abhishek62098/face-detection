@@ -1,0 +1,12 @@
+to run the application go to cmd 
+use 
+docker build -t yolo8-face .
+
+after completion 
+
+run 
+docker run -p 8501:8501 yolo8-face
+
+go to http://localhost:8501/
+
+frag your file and check json result
